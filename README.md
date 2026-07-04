@@ -79,7 +79,3 @@ Addresses are geocoded once via the free [Nominatim](https://nominatim.org/) ser
 ## 📄 License
 
 GPL-2.0-or-later — the same license as WordPress.
-
----
-
-Built by [adash.io](https://adash.io/)
