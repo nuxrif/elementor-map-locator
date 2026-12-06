@@ -79,3 +79,7 @@ Addresses are geocoded once via the free [Nominatim](https://nominatim.org/) ser
 ## 📄 License
 
 GPL-2.0-or-later — the same license as WordPress.
+
+---
+
+Built by **[Sharif Ahammed](https://sharif.bd/)** (nuxrif), software engineer from Dhaka, Bangladesh. Project page: [sharif.bd/projects/elementor-map-locator](https://sharif.bd/projects/elementor-map-locator/)
